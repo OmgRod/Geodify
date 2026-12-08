@@ -1,12 +1,12 @@
 {
-    "geode": "5.9.0",
+    "geode": "6.1.0",
     "gd": {
-        "android": "2.2081",
-        "win": "2.2081",
-        "mac": "2.2081",
-        "ios": "2.2081"
+        "android": "2.2091",
+        "win": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
     },
-    "version": "v3.0.4",
+    "version": "v3.0.5",
     "id": "omgrod.geodify",
     "name": "Geodify",
     "developers": ["Cosmella-v", "OmgRod"],
@@ -297,10 +297,10 @@
     },
     "tags": ["content", "customization", "enhancement", "interface", "offline", "universal"],
     "links": {
-        "source": "https://github.com/OmgRod/Geodify"
+        "source": "https://github.com/Fineexe/Geodify"
     },
     "issues": {
         "info": "Create an issue or create feature requests on the GitHub repository.",
-        "url": "https://github.com/OmgRod/Geodify/issues"
+        "url": "https://github.com/Fineexe/Geodify/issues"
     }
 }
